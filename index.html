@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JV Producer — Apresentação Profissional</title>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <style>
+    :root{
+      /* PALETA PREMIUM — ULTRA LEGÍVEL (ACIMA DE APPLE) */
+      --bg:#0b1020;          /* fundo base escuro elegante */
+      --bg-soft:#111729;     /* azul profundo principal */
+      --card:#0f162e;        /* cartões */
+      --text:#f8fafc;        /* branco real legível */
+      --muted:#cbd5f5;       /* azul claro para leitura */
+      --accent:#1e41bc;      /* azul gradiente */
+      --line:rgba(255,255,255,.08);
+    }
+
+    *{margin:0;padding:0;box-sizing:border-box}
+
+    body{
+      font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
+      background:
+        radial-gradient(900px 500px at 90% -10%, rgba(30,65,188,0.35), transparent 60%),
+        radial-gradient(700px 400px at 10% 30%, rgba(30,65,188,0.25), transparent 60%),
+        linear-gradient(180deg, #0b1020, #070b18);
+      color:var(--text);
+      line-height:1.7;
+      letter-spacing:.35px;
+      overflow-x:hidden;
+    }
+
+    .container{
+      max-width:1180px;
+      margin:0 auto;
+      padding:140px 32px;
+    }
+
+    header{
+      min-height:90vh;
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+    }
+
+    h1{
+      font-size:clamp(3.6rem,6vw,5.4rem);
+      font-weight:600;
+      letter-spacing:-.05em;
+      margin-bottom:32px;
+      color:var(--text);
+    }
+
+    h2{
+      font-size:2.5rem;
+      font-weight:500;
+      letter-spacing:-.03em;
+      margin-bottom:42px;
+      display:flex;
+      align-items:center;
+      gap:16px;
+      color:var(--text);
+    }
+
+    h2 i{
+      font-size:1.2rem;
+      color:var(--accent);
+    }
+
+    .subtitle{
+      max-width:880px;
+      font-size:1.15rem;
+      color:var(--muted);
+    }
+
+    section{
+      margin-top:220px;
+    }
+
+    p{
+      max-width:880px;
+      font-size:1.05rem;
+      color:var(--muted);
+    }
+
+    .accent{color:var(--accent)}
+
+    .grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+      gap:46px;
+      margin-top:82px;
+    }
+
+    .card{
+      background:linear-gradient(180deg, #111729, #0f162e);
+      border:1px solid var(--line);
+      border-radius:30px;
+      padding:60px 52px;
+      font-size:1rem;
+      color:var(--muted);
+      box-shadow:0 30px 60px rgba(0,0,0,0.45);
+    }
+
+    footer{
+      margin-top:260px;
+      border-top:1px solid var(--line);
+      padding-top:100px;
+    }
+
+    a{color:var(--text);text-decoration:none;font-weight:500}
+
+    /* ===== ANIMAÇÕES ===== */
+    .reveal{
+      opacity:0;
+      transform:translateY(32px);
+      transition:opacity 1s ease, transform 1s ease;
+    }
+
+    .reveal.active{
+      opacity:1;
+      transform:translateY(0);
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+
+    <header class="reveal">
+      <h1>JV Producer</h1>
+      <p class="subtitle">Apresentação profissional de <span class="accent">João Victor Almeida Silva</span>. Editor de vídeo e produtor audiovisual em formação, atuando com responsabilidade, processo e entrega fiel.</p>
+    </header>
+
+    <section class="reveal">
+      <h2><i class="fa-solid fa-user"></i>Apresentação</h2>
+      <p>Tenho 18 anos e atuo com mentalidade profissional desde o primeiro contato. Mesmo no início oficial no mercado, minha postura é de empresa: organização, clareza e comprometimento absoluto com cada entrega.</p>
+    </section>
+
+    <section class="reveal">
+      <h2><i class="fa-solid fa-graduation-cap"></i>Formação</h2>
+      <div class="grid">
+        <div class="card">
+          <strong>Tecnólogo em Produção Audiovisual</strong><br/><br/>
+          Cursando na ESAMC Santos, com foco em linguagem audiovisual, narrativa e processos criativos aplicados ao mercado.
+        </div>
+      </div>
+    </section>
+
+    <section class="reveal">
+      <h2><i class="fa-solid fa-compass"></i>Valores</h2>
+      <div class="grid">
+        <div class="card">Compromisso com prazos, alinhamento e responsabilidade.</div>
+        <div class="card">Clareza na comunicação visual e narrativa.</div>
+        <div class="card">Responsabilidade com o nome, o processo e a entrega.</div>
+        <div class="card">Evolução técnica e criativa constante.</div>
+      </div>
+    </section>
+
+    <section class="reveal">
+      <h2><i class="fa-solid fa-sliders"></i>Processo</h2>
+      <p>Cada projeto começa pelo entendimento real da necessidade do cliente. A edição é construída com foco em narrativa, ritmo e coerência visual, mantendo abertura para feedback sem comprometer a qualidade final.</p>
+    </section>
+
+    <footer class="reveal">
+      <h2><i class="fa-solid fa-envelope"></i>Contato</h2>
+      <p>Para propostas, apresentações ou conversas iniciais:<br/><br/>
+      <a href="mailto:jvproducerr@gmail.com">jvproducerr@gmail.com</a><br/>
+      WhatsApp: +55 13 99648-4070</p>
+    </footer>
+
+  </div>
+
+  <script>
+    const reveals = document.querySelectorAll('.reveal');
+
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if(entry.isIntersecting){
+          entry.target.classList.add('active');
+        }
+      });
+    }, { threshold: 0.15 });
+
+    reveals.forEach(el => observer.observe(el));
+  </script>
+
+</body>
+</html>
